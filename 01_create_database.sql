@@ -1,0 +1,1 @@
+CREATE TABLE transactions (transaction_id TEXT PRIMARY KEY, transaction_amount REAL, hour_of_day INTEGER, channel TEXT, geography TEXT, transactions_last_24h INTEGER, fraud_flag INTEGER);
